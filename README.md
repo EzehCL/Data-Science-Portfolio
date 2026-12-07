@@ -7,11 +7,11 @@
 - Teamwork, Excellent communication, Stakeholder management, Report building, Project timing, Open-minded, Critical and innovative thinker, Proactive, Appreciate Feedback.
   
 **Technical Skill**
-**Data Analysis:** Data cleaning, data transformation, exploratory data analysis (EDA), trend analysis.
-**Data Visualization:** Interactive dashboards, charts, reports, and KPI monitoring.
-**Business Intelligence:** Performance tracking, customer insights, sales analysis, and business reporting.
-**Tools:** Microsoft Excel and Power BI.
-**Analytical Skills:** Critical thinking, problem-solving, statistical analysis, and data storytelling.  
+- **Data Analysis:** Data cleaning, data transformation, exploratory data analysis (EDA), trend analysis.
+- **Data Visualization:** Interactive dashboards, charts, reports, and KPI monitoring.
+- **Business Intelligence:** Performance tracking, customer insights, sales analysis, and business reporting.
+- **Tools:** Microsoft Excel and Power BI.
+- **Analytical Skills:** Critical thinking, problem-solving, statistical analysis, and data storytelling.  
 
 # Programming and Database Management
 - Python, SQL, Pandas, NumPy, Scikit-Learn, Matplotlib, Seaborn
