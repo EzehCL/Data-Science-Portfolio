@@ -3,14 +3,13 @@
 # Projects
 ### Project 1
 **Business Intelligence Analyst – Customer Insights & Sales Optimization – Shopee Brazil (_March 2025 – April 2025_)**
-- [Project](https://drive.google.com/file/d/1nAdT2bTuKYYVSV4RCInYN08ujtEmsnZP/view?usp=drive_link)
-- [Business Intelligence Report](https://drive.google.com/file/d/14GfMExtPyflXIOP60hlSArU2bLbnfoyQ/view?usp=drive_link)
+- Developed an interactive **Shopee Brazil Customers' Insights Dashboard** to analyse customer behaviour, purchasing patterns, and overall business performance.
+- Evaluated 50K customers and 275K products purchased, generating approximately 263.69M in revenue excluding tax and 276.95M including tax.
+- Analysed customer demographics, including gender distribution and geographical sales performance across four countries, identifying Colombia as the largest contributor.
+- Compared product category performance by sales volume and revenue, identifying footwear, apparel, and electronics as unit sales leaders, while home décor generated the highest revenue.
+- [Customers' Insight Dashboard](https://drive.google.com/file/d/1nAdT2bTuKYYVSV4RCInYN08ujtEmsnZP/view?usp=drive_link)
+- [Customers' Insight Report](https://drive.google.com/file/d/14GfMExtPyflXIOP60hlSArU2bLbnfoyQ/view?usp=drive_link)
   
-- Conducted in-depth data analyses on customer behaviour, uncovering key correlations that boosted customer retention and increased sales by 12%.
--	Improved marketing ROI through the design of Power BI dashboards that help track customer demographics and sales performance 
--	Delivered actionable insights to enhance user engagement and conversion across multiple marketing channels.
-
-
 
 ### Project 2
 **Machine Learning Analyst– Machine Learning-Driven Loan Risk Prediction and Approval Optimization -- Bajaj Finserv, India (_March 2025 – April 2025_)**
@@ -23,14 +22,14 @@
 
 
 ### Project 3
-**Data Analyst for Real Estate Stakeholders Project Industry (_Feb. 2025 – March 2025_)**
-- [Project](https://drive.google.com/file/d/1EsBqYiWKw7d3SK6RzcV1t71AeEh-Tcm_/view?usp=drive_link)
-- [Business Intelligence Report](https://drive.google.com/file/d/1_1EbIOlWNyUrQSruXQs423lRmObGF2a8/view?usp=drive_link)
-
-- Built interactive dashboards consolidating property KPIs to enable real-time market analysis for investors and stakeholders.
--	Performed exploratory data analysis (EDA) to identify trends and correlations, improving investment decision-making accuracy.
--	Improved KPI visibility and reporting, supporting a data-driven culture across teams.
-
+**Data Analysis for Real Estate Stakeholders Project Industry (_Feb. 2025 – March 2025_)**
+- Developed an interactive **Unified Properties Dashboard** to analyse resale flat transactions across different towns, flat types, and years.
+- Examined 88 months of transaction data, covering approximately 141.67K property blocks and a total resale value of $63 billion.
+- Analysed property resale trends, transaction values, yearly averages, and variations across locations and flat categories.
+- Presented key insights through interactive data visualisations to support property market analysis, pricing comparisons, and informed investment decisions.
+- [Property Market Dashboard](https://drive.google.com/file/d/1EL76mAqoiw5YfJoyYdneb7cZU-LGPU8p/view?usp=drive_link)
+- [Property Market Report](https://drive.google.com/file/d/1FYvupp8PXUsZm5vqw0gZgoNeLBtubbBV/view?usp=drive_link)
+ 
 
 ### Project 4
 **Machine Learning Analyst-Heart Disease Risk Prediction Model for Early Intervention–Parkway Pantai Healthcare, India (_Feb. 2025 – March 2025_)**
@@ -53,11 +52,11 @@
 
 
 ### Project 6
-**Data Analyst-- Call Centre Performance Dashboard**
-- Analyses call centre performance across four locations: Los Angeles, Baltimore, Chicago, and Denver.
-- Evaluates customer interactions across four service channels: Call Centre, Email, Web, and Chatbot.
-- Monitors key performance indicators (KPIs), including customer sentiment, customer satisfaction (CSAT), call duration, and SLA compliance.
-- Uses interactive dashboards to identify performance trends, highlight service gaps, and support data-driven decisions to improve customer experience and operational efficiency.
+**Data Analysis-- Call Centre Performance Dashboard**
+- Analysed call centre performance across four locations: Los Angeles, Baltimore, Chicago, and Denver.
+- Evaluated customer interactions across four service channels: Call Centre, Email, Web, and Chatbot.
+- Monitored key performance indicators (KPIs), including customer sentiment, customer satisfaction (CSAT), call duration, and SLA compliance.
+- Used interactive dashboards to identify performance trends, highlight service gaps, and support data-driven decisions to improve customer experience and operational efficiency.
 - [Call Centre Performance Dashboard](https://drive.google.com/file/d/13FRQha56IYe3JO1iV6NjewOOOt7Nc0Hs/view?usp=drive_link)
 - [Report](https://drive.google.com/file/d/1ZjqKNQprsI730ts63G2cDJeSXLywEok8/view?usp=drive_link)
 
@@ -67,9 +66,53 @@
 - Tracked key performance metrics, including appearances, goals, assists, dribbles, interceptions, tackles, and duels.
 - Incorporated interactive filters for Club and Player Name to enable detailed analysis of individual and club performances.
 - Presented player statistics through data visualisations to identify performance trends, compare contributions, and support data-driven insights.
+- [FIFA World Cup Players' Performance Report](https://drive.google.com/file/d/1GvDQhXJRD-yrAEpUkOAjBAvIFkqQCz4k/view?usp=drive_link)
+- [Report](https://drive.google.com/file/d/1MGMw4_FjVsmiwY7ywmrAgqYR6ZzbxeyX/view?usp=drive_link)
 
+### Project 8
+**Data Analysis-- Health Insurance Overview**
+- Developed an interactive **Health Insurance Overview Dashboard** to analyse insurance costs across 46 policyholders.
+- Examined how insurance premiums vary based on age, gender, smoking status, number of children, and geographical location.
+- Used data visualisations and comparative analysis to identify key factors influencing insurance costs.
+- Provided insights into major cost drivers, spending patterns, and potential areas for further investigation and decision-making.
+- [Health Insurance Overview Dashboard](https://drive.google.com/file/d/16uFJC6e6DytFQjD6cKyvxmM7NS_PD02Y/view?usp=drive_link)
+- [Report](https://drive.google.com/file/d/1MEYtIVEPX2EuWzR3rRQ5b-N8EJCasX2e/view?usp=drive_link)
 
+- ### Project 9
+  **Data Analysis--Project Achievement and Performance Report**
+- Developed an interactive **Project Achievement and Performance Dashboard** to monitor project delivery, budget utilisation, and workload distribution across the project portfolio.
+- Analysed planned versus actual project costs, revealing approximately 10M (27%) in budget savings against the total planned budget of 37M.
+- Monitored project completion rates and task statuses, identifying completed, delayed, not-started, and cancelled activities.
+- Provided actionable insights into project progress, financial performance, and workload distribution to support management decisions and improve project delivery.
+- [Project Achievement and Performance Report Dashboard](https://drive.google.com/file/d/16uFJC6e6DytFQjD6cKyvxmM7NS_PD02Y/view?usp=drive_link)
+- [Project Achievement and Performance Report](https://drive.google.com/file/d/1MEYtIVEPX2EuWzR3rRQ5b-N8EJCasX2e/view?usp=drive_link)
 
+  ### Project 10
+  ***Data Analysis--Retail Inventory Performance and Profitability Report**
+- Developed an interactive **Retail Inventory Performance and Profitability Dashboard** to analyse 1,000 products across eight categories and ten suppliers.
+- Monitored key business metrics, including product distribution, revenue, profitability, units sold, and stock availability.
+- Evaluated category performance and supplier contributions to identify revenue trends, profitability drivers, and inventory distribution.
+- Identified Electronics as the leading revenue contributor and assessed stock levels to highlight low-stock products and support better inventory management.
+- [Retail Inventory Performance and Profitability Dashboard](https://drive.google.com/file/d/1llBvqKuA4GKaz6oRaTJ8o-1Ap2j0htEZ/view?usp=drive_link)
+- [Retail Inventory Performance and Profitability Report](https://drive.google.com/file/d/1KdO4jnJ0nGCz25WeNzf_mBCF7D3hOMSH/view?usp=drive_link)
+
+  ### Project 11
+  **Data Analysis--Supermarket Sales Performance Report**
+- Developed an interactive **Supermarket Sales Performance Dashboard** to analyse sales activities and business performance for January and February.
+- Tracked key performance indicators, including total sales (USD 10.86K), 70 customers, 70 orders, and 168 units sold.
+- Analysed monthly sales trends to identify the significant difference in sales performance between January and February.
+- Evaluated customer purchasing patterns and order distribution to identify repeat customers, sales trends, and opportunities for business growth.
+- [Supermarket Sales Performance Dashboard](https://drive.google.com/file/d/1d4OId3nRX4KhXQhkq78MMOnb-kVOCHMb/view?usp=drive_link)
+- [Supermarket Sales Performance Report](https://drive.google.com/file/d/1MPPnl8TAaaW9jPsQqaACFxv7Cg5bfaru/view?usp=drive_link)
+
+- ### Project 12
+  **Data Analysis--Technology Products Portfolio & Market Analysis Report**
+- Developed an interactive **Technology Products Portfolio & Market Analysis Dashboard** to analyse 30 technology devices across 10 brands and 6 countries.
+- Evaluated product pricing, brand distribution, country of origin, and overall portfolio composition.
+- Analysed pricing trends, highlighting the concentration of products within the mid-to-premium range and flagship devices costing up to approximately $2,000.
+- Presented key market insights through data visualisations to support product comparisons, pricing analysis, and data-driven business decisions.
+  [Technology Products Portfolio & Market Analysis Dashboard](https://drive.google.com/file/d/1EfB3fXqxxD9XVA2d-9B-wlzQ5SF8PyzD/view?usp=drive_link)
+  [Technology Products Portfolio & Market Analysis Report](https://drive.google.com/file/d/1Y6ho9CuZiACLbkOXtoLGWtv2qRJQMmJ2/view?usp=drive_link)
 
 # Education
 - Bachelor of Science (BSc) in Industrial Engineering & Management @ Fontys University of Applied Sciences, Eindhoven, The Netherlands		2019 – 2023
