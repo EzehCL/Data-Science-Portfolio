@@ -2,6 +2,35 @@
 # Professional Profile
 - I am a data analytics and data science professional with a background in Industrial Engineering and Management, passionate about transforming complex datasets into meaningful insights that support business growth, operational efficiency, and strategic decision-making. My expertise includes data cleaning, exploratory data analysis, statistical analysis, dashboard development, data visualisation, predictive modelling, and machine learning. I combine analytical thinking, business understanding, and technical skills to identify trends, solve business problems, optimise processes, and communicate data-driven recommendations.
 
+# Skills
+**Soft Skills**
+- Teamwork, Excellent communication, Stakeholder management, Report building, Project timing, Open-minded, Critical and innovative thinker, Proactive, Appreciate Feedback.
+  
+**Technical Skill**
+**Data Analysis:** Data cleaning, data transformation, exploratory data analysis (EDA), trend analysis.
+**Data Visualization:** Interactive dashboards, charts, reports, and KPI monitoring.
+**Business Intelligence:** Performance tracking, customer insights, sales analysis, and business reporting.
+**Tools:** Microsoft Excel and Power BI.
+**Analytical Skills:** Critical thinking, problem-solving, statistical analysis, and data storytelling.  
+
+# Programming and Database Management
+- Python, SQL, Pandas, NumPy, Scikit-Learn, Matplotlib, Seaborn
+
+# Platform
+- Google Colab, Jupyter Notebook
+
+# Tools
+- Power BI, Excel, PowerPoint, and Python
+
+# Business and Process Improvement
+- Root Cause Analysis
+- Lean Six Sigma
+- Pareto Analysis
+- Inventory Optimisation
+- Process Improvement
+- Supply Chain Analytics
+- Logistics Analysis
+
 # Projects
 ### Project 1
 **Business Intelligence Analyst – Customer Insights & Sales Optimization – Shopee Brazil (_March 2025 – April 2025_)**
@@ -130,24 +159,5 @@
 -	Microsoft Excel: Used Pivot Tables to summarize and analyse large datasets easily, and to connect with multiple data sources with Power Query
 -	Storytelling (with data): To turn data insights into a clear narrative that explains “what happened, why it matters, and what to do next.”
 -	Structured Query Language (SQL): To create and retrieve data from a relational database
-
-
-# Frameworks
-- Pandas, NumPy, Scikit-Learn, Matplotlib, Seaborn
-
-# Langauge
-- Python
-
-# Platform
-- Google Collab, Jupyter Notebook
-
-# Tools
-- Power BI, Excel, PowerPoint
-
-# Skills
-**Soft Skills**
-- Teamwork, Excellent communication, Stakeholder management, Report building, Project timing, Open-minded, Critical and innovative thinker, Proactive, Appreciate Feedback.
-  
-**Technical Skill**
-- Six Sigma Methodology, Operational Excellence, Lean Management, Microsoft Outlook Calendar, Microsoft Office, and Google Docs              
+            
 
