@@ -13,13 +13,11 @@
 
 ### Project 2
 **Machine Learning Analyst– Machine Learning-Driven Loan Risk Prediction and Approval Optimization -- Bajaj Finserv, India (_March 2025 – April 2025_)**
-- [Project](https://drive.google.com/file/d/1UohW1cxnwDuJZFXfxWgR5KDM43UW-rKn/view?usp=drive_link)
-  
 -	Developed supervised learning models (Random Forest, Logistic Regression, KNN) to predict loan defaults with 81% accuracy.
 -	Analyzed and built datasets for training, improving decision-making efficiency by 40% and reducing default rates by 18%.
 -	Presented model results and recommendations clearly to non-technical stakeholders.
-
-
+- [Machine Learning](https://drive.google.com/file/d/1UohW1cxnwDuJZFXfxWgR5KDM43UW-rKn/view?usp=drive_link)
+  
 
 ### Project 3
 **Data Analysis for Real Estate Stakeholders Project Industry (_Feb. 2025 – March 2025_)**
@@ -33,23 +31,20 @@
 
 ### Project 4
 **Machine Learning Analyst-Heart Disease Risk Prediction Model for Early Intervention–Parkway Pantai Healthcare, India (_Feb. 2025 – March 2025_)**
-- [Project](https://drive.google.com/file/d/1AlgQkKvrLLZNLbQzf7jmzu51Ga-DYRJJ/view?usp=drive_link)
-
 - Achieved an accuracy score of 73% in predicting heart disease through the development of a machine learning model. This helped with early detection and aided prevention efforts
 -	Conducted exploratory data analysis (EDA) on large datasets of patient information, identifying key risk factors and correlations that informed model development.
 -	Enhanced healthcare outcomes through the prediction of heart disease, positively impacting patients’ well-being.
-
+- [Machine Learning](https://drive.google.com/file/d/1AlgQkKvrLLZNLbQzf7jmzu51Ga-DYRJJ/view?usp=drive_link)
 
 
 ### Project 5
 **Data Analyst--Customer Retention and Performance Monitoring Dashboard – Ons Huis, Netherlands (_March 2020 – May 2020_)**
-- [Project](https://docs.google.com/spreadsheets/d/1IUalI6zCC1hw-A6R_MYvj6BelLBAE2gg/edit?usp=drive_link&ouid=109834936804106220766&rtpof=true&sd=true)
-- [Business Intelligence Report](https://drive.google.com/file/d/16CcuViWLgNjG4HeBcP7bi_xN6xzLgrmQ/view?usp=drive_link)
-  
 -	Created and maintained KPI dashboards for tracking occupancy, revenue, and customer satisfaction using Excel and Power BI.
 -	Identified actionable trends that led to a 15% increase in property revenue and a 10% improvement in customer retention.
 - Provided actionable recommendations to management, contributing to a 15% growth in revenue.
-
+- [Property Performance Analysis Visualization and Dashboard](https://docs.google.com/spreadsheets/d/1BamYBnk2PXQOq7zUGqLzISS2K1IhiY6d/edit?usp=drive_link&ouid=109834936804106220766&rtpof=true&sd=true)
+- [Property Performance Analysis Report](https://drive.google.com/file/d/1NiSkkErWhBcCBOZEkAI4Y6N6qLpdF26u/view?usp=drive_link)
+  
 
 ### Project 6
 **Data Analysis-- Call Centre Performance Dashboard**
@@ -117,9 +112,9 @@
 - Evaluated product pricing, brand distribution, country of origin, and overall portfolio composition.
 - Analysed pricing trends, highlighting the concentration of products within the mid-to-premium range and flagship devices costing up to approximately $2,000.
 - Presented key market insights through data visualisations to support product comparisons, pricing analysis, and data-driven business decisions.
-  [Technology Products Portfolio & Market Analysis Dashboard](https://drive.google.com/file/d/1EfB3fXqxxD9XVA2d-9B-wlzQ5SF8PyzD/view?usp=drive_link)
-  [Technology Products Portfolio & Market Analysis Report](https://drive.google.com/file/d/1Y6ho9CuZiACLbkOXtoLGWtv2qRJQMmJ2/view?usp=drive_link)
-  [Excel Data](https://docs.google.com/spreadsheets/d/14ee-32mDuOhPD4G2ePjvAehr_O-H_zdW/edit?usp=drive_link&ouid=109834936804106220766&rtpof=true&sd=true)
+- [Technology Products Portfolio & Market Analysis Dashboard](https://drive.google.com/file/d/1EfB3fXqxxD9XVA2d-9B-wlzQ5SF8PyzD/view?usp=drive_link)
+- [Technology Products Portfolio & Market Analysis Report](https://drive.google.com/file/d/1Y6ho9CuZiACLbkOXtoLGWtv2qRJQMmJ2/view?usp=drive_link)
+- [Excel Data](https://docs.google.com/spreadsheets/d/14ee-32mDuOhPD4G2ePjvAehr_O-H_zdW/edit?usp=drive_link&ouid=109834936804106220766&rtpof=true&sd=true)
 
 # Education
 - Bachelor of Science (BSc) in Industrial Engineering & Management @ Fontys University of Applied Sciences, Eindhoven, The Netherlands		2019 – 2023
@@ -129,8 +124,8 @@
 # Certification
 ** Certificate in Data Science @ Xaltius Academy The Philippines (Online)(_September 2024 - March 2025_)**
 - Machine Learning with Python: Completed practical training in Machine Learning, gaining hands-on experience in data preprocessing, model building, and predictive analysis
--	Power BI: Built interactive dashboards to visualize and analyse business data. from multiple data sources.
--	Microsoft Excel: To use Pivot Tables to summarize and analyse large datasets easily, and to connect with multiple data sources with Power Query
+-	Power BI: Built interactive dashboards to visualize and analyse business data from multiple data sources.
+-	Microsoft Excel: Used Pivot Tables to summarize and analyse large datasets easily, and to connect with multiple data sources with Power Query
 -	Storytelling (with data): To turn data insights into a clear narrative that explains “what happened, why it matters, and what to do next.”
 -	Structured Query Language (SQL): To create and retrieve data from a relational database
 
