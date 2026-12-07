@@ -1,4 +1,6 @@
 # Data-Science-Portfolio
+# Professional Profile
+- I am a data analytics and data science professional with a background in Industrial Engineering and Management, passionate about transforming complex datasets into meaningful insights that support business growth, operational efficiency, and strategic decision-making. My expertise includes data cleaning, exploratory data analysis, statistical analysis, dashboard development, data visualisation, predictive modelling, and machine learning. I combine analytical thinking, business understanding, and technical skills to identify trends, solve business problems, optimise processes, and communicate data-driven recommendations.
 
 # Projects
 ### Project 1
