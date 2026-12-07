@@ -12,7 +12,7 @@
   
 
 ### Project 2
-**Machine Learning Analyst– Machine Learning-Driven Loan Risk Prediction and Approval Optimization -- Bajaj Finserv, India (_March 2025 – April 2025_)**
+**Machine Learning Analysis– Machine Learning-Driven Loan Risk Prediction and Approval Optimization -- Bajaj Finserv, India (_March 2025 – April 2025_)**
 -	Developed supervised learning models (Random Forest, Logistic Regression, KNN) to predict loan defaults with 81% accuracy.
 -	Analyzed and built datasets for training, improving decision-making efficiency by 40% and reducing default rates by 18%.
 -	Presented model results and recommendations clearly to non-technical stakeholders.
@@ -30,7 +30,7 @@
  
 
 ### Project 4
-**Machine Learning Analyst-Heart Disease Risk Prediction Model for Early Intervention–Parkway Pantai Healthcare, India (_Feb. 2025 – March 2025_)**
+**Machine Learning Analysis-Heart Disease Risk Prediction Model for Early Intervention–Parkway Pantai Healthcare, India (_Feb. 2025 – March 2025_)**
 - Achieved an accuracy score of 73% in predicting heart disease through the development of a machine learning model. This helped with early detection and aided prevention efforts
 -	Conducted exploratory data analysis (EDA) on large datasets of patient information, identifying key risk factors and correlations that informed model development.
 -	Enhanced healthcare outcomes through the prediction of heart disease, positively impacting patients’ well-being.
