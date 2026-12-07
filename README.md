@@ -29,14 +29,14 @@
 
 - Built interactive dashboards consolidating property KPIs to enable real-time market analysis for investors and stakeholders.
 -	Performed exploratory data analysis (EDA) to identify trends and correlations, improving investment decision-making accuracy.
--	Improved KPI visibility and report, supporting a data-driven culture across teams.
+-	Improved KPI visibility and reporting, supporting a data-driven culture across teams.
 
 
 ### Project 4
 **Machine Learning Analyst-Heart Disease Risk Prediction Model for Early Intervention–Parkway Pantai Healthcare, India (_Feb. 2025 – March 2025_)**
 - [Project](https://drive.google.com/file/d/1AlgQkKvrLLZNLbQzf7jmzu51Ga-DYRJJ/view?usp=drive_link)
 
-- Achieved an accuracy score of 73% to predict heart disease through the development of a machine learning model. This helped with early detection and aided prevention efforts
+- Achieved an accuracy score of 73% in predicting heart disease through the development of a machine learning model. This helped with early detection and aided prevention efforts
 -	Conducted exploratory data analysis (EDA) on large datasets of patient information, identifying key risk factors and correlations that informed model development.
 -	Enhanced healthcare outcomes through the prediction of heart disease, positively impacting patients’ well-being.
 
@@ -51,6 +51,26 @@
 -	Identified actionable trends that led to a 15% increase in property revenue and a 10% improvement in customer retention.
 - Provided actionable recommendations to management, contributing to a 15% growth in revenue.
 
+
+### Project 6
+**Data Analyst-- Call Centre Performance Dashboard**
+- Analyses call centre performance across four locations: Los Angeles, Baltimore, Chicago, and Denver.
+- Evaluates customer interactions across four service channels: Call Centre, Email, Web, and Chatbot.
+- Monitors key performance indicators (KPIs), including customer sentiment, customer satisfaction (CSAT), call duration, and SLA compliance.
+- Uses interactive dashboards to identify performance trends, highlight service gaps, and support data-driven decisions to improve customer experience and operational efficiency.
+- [Call Centre Performance Dashboard](https://drive.google.com/file/d/13FRQha56IYe3JO1iV6NjewOOOt7Nc0Hs/view?usp=drive_link)
+- [Report](https://drive.google.com/file/d/1ZjqKNQprsI730ts63G2cDJeSXLywEok8/view?usp=drive_link)
+
+### Project 7
+**Data Analysis-- FIFA World Cup Players' Performance Report**
+- Developed an interactive **FIFA World Cup Players' Performance Dashboard** to analyse and compare the performance of six football players.
+- Tracked key performance metrics, including appearances, goals, assists, dribbles, interceptions, tackles, and duels.
+- Incorporated interactive filters for Club and Player Name to enable detailed analysis of individual and club performances.
+- Presented player statistics through data visualisations to identify performance trends, compare contributions, and support data-driven insights.
+
+
+
+
 # Education
 - Bachelor of Science (BSc) in Industrial Engineering & Management @ Fontys University of Applied Sciences, Eindhoven, The Netherlands		2019 – 2023
 
@@ -59,7 +79,7 @@
 # Certification
 ** Certificate in Data Science @ Xaltius Academy The Philippines (Online)(_September 2024 - March 2025_)**
 - Machine Learning with Python: Completed practical training in Machine Learning, gaining hands-on experience in data preprocessing, model building, and predictive analysis
--	Power BI: To build interactive dashboards to visualize and analyse business data. from multiple data sources.
+-	Power BI: Built interactive dashboards to visualize and analyse business data. from multiple data sources.
 -	Microsoft Excel: To use Pivot Tables to summarize and analyse large datasets easily, and to connect with multiple data sources with Power Query
 -	Storytelling (with data): To turn data insights into a clear narrative that explains “what happened, why it matters, and what to do next.”
 -	Structured Query Language (SQL): To create and retrieve data from a relational database
