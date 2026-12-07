@@ -59,6 +59,7 @@
 - Used interactive dashboards to identify performance trends, highlight service gaps, and support data-driven decisions to improve customer experience and operational efficiency.
 - [Call Centre Performance Dashboard](https://drive.google.com/file/d/13FRQha56IYe3JO1iV6NjewOOOt7Nc0Hs/view?usp=drive_link)
 - [Report](https://drive.google.com/file/d/1ZjqKNQprsI730ts63G2cDJeSXLywEok8/view?usp=drive_link)
+- [Excel Worksheet Data](https://docs.google.com/spreadsheets/d/1abHJDNHIbVUkMSbz-RayKguacs17e_RE/edit?usp=drive_link&ouid=109834936804106220766&rtpof=true&sd=true)
 
 ### Project 7
 **Data Analysis-- FIFA World Cup Players' Performance Report**
@@ -68,6 +69,7 @@
 - Presented player statistics through data visualisations to identify performance trends, compare contributions, and support data-driven insights.
 - [FIFA World Cup Players' Performance Report](https://drive.google.com/file/d/1GvDQhXJRD-yrAEpUkOAjBAvIFkqQCz4k/view?usp=drive_link)
 - [Report](https://drive.google.com/file/d/1MGMw4_FjVsmiwY7ywmrAgqYR6ZzbxeyX/view?usp=drive_link)
+- [Excel Data](https://docs.google.com/spreadsheets/d/1O6b8WuFTWYs9A8TqvYsLQ9gmvZGItKi1/edit?usp=drive_link&ouid=109834936804106220766&rtpof=true&sd=true)
 
 ### Project 8
 **Data Analysis-- Health Insurance Overview**
@@ -77,6 +79,7 @@
 - Provided insights into major cost drivers, spending patterns, and potential areas for further investigation and decision-making.
 - [Health Insurance Overview Dashboard](https://drive.google.com/file/d/16uFJC6e6DytFQjD6cKyvxmM7NS_PD02Y/view?usp=drive_link)
 - [Report](https://drive.google.com/file/d/1MEYtIVEPX2EuWzR3rRQ5b-N8EJCasX2e/view?usp=drive_link)
+- [Excel Data](https://docs.google.com/spreadsheets/d/1O6b8WuFTWYs9A8TqvYsLQ9gmvZGItKi1/edit?usp=drive_link&ouid=109834936804106220766&rtpof=true&sd=true)
 
 - ### Project 9
   **Data Analysis--Project Achievement and Performance Report**
@@ -86,6 +89,7 @@
 - Provided actionable insights into project progress, financial performance, and workload distribution to support management decisions and improve project delivery.
 - [Project Achievement and Performance Report Dashboard](https://drive.google.com/file/d/16uFJC6e6DytFQjD6cKyvxmM7NS_PD02Y/view?usp=drive_link)
 - [Project Achievement and Performance Report](https://drive.google.com/file/d/1MEYtIVEPX2EuWzR3rRQ5b-N8EJCasX2e/view?usp=drive_link)
+- [Excel Data](https://docs.google.com/spreadsheets/d/15cv0S_mXgvVfKgqzXK6CgQgcRMsir0ZM/edit?usp=drive_link&ouid=109834936804106220766&rtpof=true&sd=true)
 
   ### Project 10
   ***Data Analysis--Retail Inventory Performance and Profitability Report**
@@ -95,6 +99,7 @@
 - Identified Electronics as the leading revenue contributor and assessed stock levels to highlight low-stock products and support better inventory management.
 - [Retail Inventory Performance and Profitability Dashboard](https://drive.google.com/file/d/1llBvqKuA4GKaz6oRaTJ8o-1Ap2j0htEZ/view?usp=drive_link)
 - [Retail Inventory Performance and Profitability Report](https://drive.google.com/file/d/1KdO4jnJ0nGCz25WeNzf_mBCF7D3hOMSH/view?usp=drive_link)
+- [Excel Data](https://docs.google.com/spreadsheets/d/1YPb7_Jo0mnDj2eyybsiv1LnqRYvIg9ZD/edit?usp=drive_link&ouid=109834936804106220766&rtpof=true&sd=true)
 
   ### Project 11
   **Data Analysis--Supermarket Sales Performance Report**
@@ -104,6 +109,7 @@
 - Evaluated customer purchasing patterns and order distribution to identify repeat customers, sales trends, and opportunities for business growth.
 - [Supermarket Sales Performance Dashboard](https://drive.google.com/file/d/1d4OId3nRX4KhXQhkq78MMOnb-kVOCHMb/view?usp=drive_link)
 - [Supermarket Sales Performance Report](https://drive.google.com/file/d/1MPPnl8TAaaW9jPsQqaACFxv7Cg5bfaru/view?usp=drive_link)
+- [Excel Data](https://docs.google.com/spreadsheets/d/1-Ib6xeJwMR-Zdltx4Yju1FqcNkQ3JXBs/edit?usp=drive_link&ouid=109834936804106220766&rtpof=true&sd=true)
 
 - ### Project 12
   **Data Analysis--Technology Products Portfolio & Market Analysis Report**
@@ -113,6 +119,7 @@
 - Presented key market insights through data visualisations to support product comparisons, pricing analysis, and data-driven business decisions.
   [Technology Products Portfolio & Market Analysis Dashboard](https://drive.google.com/file/d/1EfB3fXqxxD9XVA2d-9B-wlzQ5SF8PyzD/view?usp=drive_link)
   [Technology Products Portfolio & Market Analysis Report](https://drive.google.com/file/d/1Y6ho9CuZiACLbkOXtoLGWtv2qRJQMmJ2/view?usp=drive_link)
+  [Excel Data](https://docs.google.com/spreadsheets/d/14ee-32mDuOhPD4G2ePjvAehr_O-H_zdW/edit?usp=drive_link&ouid=109834936804106220766&rtpof=true&sd=true)
 
 # Education
 - Bachelor of Science (BSc) in Industrial Engineering & Management @ Fontys University of Applied Sciences, Eindhoven, The Netherlands		2019 – 2023
