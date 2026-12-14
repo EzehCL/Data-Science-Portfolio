@@ -30,7 +30,8 @@
 - Supply Chain Analytics
 - Logistics Analysis
 
-# Projects
+# Projects 
+## Data Analysis with Power BI
 ### Project 1
 **Business Intelligence Analyst – Customer Insights & Sales Optimization – Shopee Brazil (_March 2025 – April 2025_)**
 - Developed an interactive **Shopee Brazil Customers' Insights Dashboard** to analyse customer behaviour, purchasing patterns, and overall business performance.
@@ -39,17 +40,8 @@
 - Compared product category performance by sales volume and revenue, identifying footwear, apparel, and electronics as unit sales leaders, while home décor generated the highest revenue.
 - [Customers' Insight Dashboard](https://drive.google.com/file/d/1nAdT2bTuKYYVSV4RCInYN08ujtEmsnZP/view?usp=drive_link)
 - [Customers' Insight Report](https://drive.google.com/file/d/14GfMExtPyflXIOP60hlSArU2bLbnfoyQ/view?usp=drive_link)
-  
 
-### Project 2
-**Machine Learning Analysis– Machine Learning-Driven Loan Risk Prediction and Approval Optimization -- Bajaj Finserv, India (_March 2025 – April 2025_)**
--	Developed supervised learning models (Random Forest, Logistic Regression, KNN) to predict loan defaults with 81% accuracy.
--	Analyzed and built datasets for training, improving decision-making efficiency by 40% and reducing default rates by 18%.
--	Presented model results and recommendations clearly to non-technical stakeholders.
-- [Machine Learning](https://drive.google.com/file/d/1UohW1cxnwDuJZFXfxWgR5KDM43UW-rKn/view?usp=drive_link)
-  
-
-### Project 3
+  ### Project 2
 **Data Analysis for Real Estate Stakeholders Project Industry (_Feb. 2025 – March 2025_)**
 - Developed an interactive **Unified Properties Dashboard** to analyse resale flat transactions across different towns, flat types, and years.
 - Examined 88 months of transaction data, covering approximately 141.67K property blocks and a total resale value of $63 billion.
@@ -57,26 +49,9 @@
 - Presented key insights through interactive data visualisations to support property market analysis, pricing comparisons, and informed investment decisions.
 - [Property Market Dashboard](https://drive.google.com/file/d/1EL76mAqoiw5YfJoyYdneb7cZU-LGPU8p/view?usp=drive_link)
 - [Property Market Report](https://drive.google.com/file/d/1FYvupp8PXUsZm5vqw0gZgoNeLBtubbBV/view?usp=drive_link)
- 
-
-### Project 4
-**Machine Learning Analysis-Heart Disease Risk Prediction Model for Early Intervention–Parkway Pantai Healthcare, India (_Feb. 2025 – March 2025_)**
-- Achieved an accuracy score of 73% in predicting heart disease through the development of a machine learning model. This helped with early detection and aided prevention efforts
--	Conducted exploratory data analysis (EDA) on large datasets of patient information, identifying key risk factors and correlations that informed model development.
--	Enhanced healthcare outcomes through the prediction of heart disease, positively impacting patients’ well-being.
-- [Machine Learning](https://drive.google.com/file/d/1AlgQkKvrLLZNLbQzf7jmzu51Ga-DYRJJ/view?usp=drive_link)
-
-
-### Project 5
-**Data Analyst--Customer Retention and Performance Monitoring Dashboard – Ons Huis, Netherlands (_March 2020 – May 2020_)**
--	Created and maintained KPI dashboards for tracking occupancy, revenue, and customer satisfaction using Excel and Power BI.
--	Identified actionable trends that led to a 15% increase in property revenue and a 10% improvement in customer retention.
-- Provided actionable recommendations to management, contributing to a 15% growth in revenue.
-- [Property Performance Analysis Visualization and Dashboard](https://docs.google.com/spreadsheets/d/1BamYBnk2PXQOq7zUGqLzISS2K1IhiY6d/edit?usp=drive_link&ouid=109834936804106220766&rtpof=true&sd=true)
-- [Property Performance Analysis Report](https://drive.google.com/file/d/1NiSkkErWhBcCBOZEkAI4Y6N6qLpdF26u/view?usp=drive_link)
   
 
-### Project 6
+### Project 3
 **Data Analysis-- Call Centre Performance Dashboard**
 - Analysed call centre performance across four locations: Los Angeles, Baltimore, Chicago, and Denver.
 - Evaluated customer interactions across four service channels: Call Centre, Email, Web, and Chatbot.
@@ -86,7 +61,7 @@
 - [Report](https://drive.google.com/file/d/1ZjqKNQprsI730ts63G2cDJeSXLywEok8/view?usp=drive_link)
 - [Excel Worksheet Data](https://docs.google.com/spreadsheets/d/1abHJDNHIbVUkMSbz-RayKguacs17e_RE/edit?usp=drive_link&ouid=109834936804106220766&rtpof=true&sd=true)
 
-### Project 7
+### Project 4
 **Data Analysis-- FIFA World Cup Players' Performance Report**
 - Developed an interactive **FIFA World Cup Players' Performance Dashboard** to analyse and compare the performance of six football players.
 - Tracked key performance metrics, including appearances, goals, assists, dribbles, interceptions, tackles, and duels.
@@ -96,7 +71,7 @@
 - [Report](https://drive.google.com/file/d/1MGMw4_FjVsmiwY7ywmrAgqYR6ZzbxeyX/view?usp=drive_link)
 - [Excel Data](https://docs.google.com/spreadsheets/d/1O6b8WuFTWYs9A8TqvYsLQ9gmvZGItKi1/edit?usp=drive_link&ouid=109834936804106220766&rtpof=true&sd=true)
 
-### Project 8
+### Project 5
 **Data Analysis-- Health Insurance Overview**
 - Developed an interactive **Health Insurance Overview Dashboard** to analyse insurance costs across 46 policyholders.
 - Examined how insurance premiums vary based on age, gender, smoking status, number of children, and geographical location.
@@ -106,7 +81,7 @@
 - [Report](https://drive.google.com/file/d/1MEYtIVEPX2EuWzR3rRQ5b-N8EJCasX2e/view?usp=drive_link)
 - [Excel Data](https://docs.google.com/spreadsheets/d/1O6b8WuFTWYs9A8TqvYsLQ9gmvZGItKi1/edit?usp=drive_link&ouid=109834936804106220766&rtpof=true&sd=true)
 
-- ### Project 9
+- ### Project 6
   **Data Analysis--Project Achievement and Performance Report**
 - Developed an interactive **Project Achievement and Performance Dashboard** to monitor project delivery, budget utilisation, and workload distribution across the project portfolio.
 - Analysed planned versus actual project costs, revealing approximately 10M (27%) in budget savings against the total planned budget of 37M.
@@ -116,7 +91,7 @@
 - [Project Achievement and Performance Report](https://drive.google.com/file/d/1MEYtIVEPX2EuWzR3rRQ5b-N8EJCasX2e/view?usp=drive_link)
 - [Excel Data](https://docs.google.com/spreadsheets/d/15cv0S_mXgvVfKgqzXK6CgQgcRMsir0ZM/edit?usp=drive_link&ouid=109834936804106220766&rtpof=true&sd=true)
 
-  ### Project 10
+  ### Project 7
   ***Data Analysis--Retail Inventory Performance and Profitability Report**
 - Developed an interactive **Retail Inventory Performance and Profitability Dashboard** to analyse 1,000 products across eight categories and ten suppliers.
 - Monitored key business metrics, including product distribution, revenue, profitability, units sold, and stock availability.
@@ -126,7 +101,7 @@
 - [Retail Inventory Performance and Profitability Report](https://drive.google.com/file/d/1KdO4jnJ0nGCz25WeNzf_mBCF7D3hOMSH/view?usp=drive_link)
 - [Excel Data](https://docs.google.com/spreadsheets/d/1YPb7_Jo0mnDj2eyybsiv1LnqRYvIg9ZD/edit?usp=drive_link&ouid=109834936804106220766&rtpof=true&sd=true)
 
-  ### Project 11
+  ### Project 8
   **Data Analysis--Supermarket Sales Performance Report**
 - Developed an interactive **Supermarket Sales Performance Dashboard** to analyse sales activities and business performance for January and February.
 - Tracked key performance indicators, including total sales (USD 10.86K), 70 customers, 70 orders, and 168 units sold.
@@ -136,7 +111,7 @@
 - [Supermarket Sales Performance Report](https://drive.google.com/file/d/1MPPnl8TAaaW9jPsQqaACFxv7Cg5bfaru/view?usp=drive_link)
 - [Excel Data](https://docs.google.com/spreadsheets/d/1-Ib6xeJwMR-Zdltx4Yju1FqcNkQ3JXBs/edit?usp=drive_link&ouid=109834936804106220766&rtpof=true&sd=true)
 
-- ### Project 12
+- ### Project 9
   **Data Analysis--Technology Products Portfolio & Market Analysis Report**
 - Developed an interactive **Technology Products Portfolio & Market Analysis Dashboard** to analyse 30 technology devices across 10 brands and 6 countries.
 - Evaluated product pricing, brand distribution, country of origin, and overall portfolio composition.
@@ -145,6 +120,31 @@
 - [Technology Products Portfolio & Market Analysis Dashboard](https://drive.google.com/file/d/1EfB3fXqxxD9XVA2d-9B-wlzQ5SF8PyzD/view?usp=drive_link)
 - [Technology Products Portfolio & Market Analysis Report](https://drive.google.com/file/d/1Y6ho9CuZiACLbkOXtoLGWtv2qRJQMmJ2/view?usp=drive_link)
 - [Excel Data](https://docs.google.com/spreadsheets/d/14ee-32mDuOhPD4G2ePjvAehr_O-H_zdW/edit?usp=drive_link&ouid=109834936804106220766&rtpof=true&sd=true)
+
+
+## Data Analysis with MS. Excel
+### Project 1
+**Data Analyst--Customer Retention and Performance Monitoring Dashboard – Ons Huis, Netherlands (_March 2020 – May 2020_)**
+-	Created and maintained KPI dashboards for tracking occupancy, revenue, and customer satisfaction using Excel and Power BI.
+-	Identified actionable trends that led to a 15% increase in property revenue and a 10% improvement in customer retention.
+- Provided actionable recommendations to management, contributing to a 15% growth in revenue.
+- [Property Performance Analysis Visualization and Dashboard](https://docs.google.com/spreadsheets/d/1BamYBnk2PXQOq7zUGqLzISS2K1IhiY6d/edit?usp=drive_link&ouid=109834936804106220766&rtpof=true&sd=true)
+- [Property Performance Analysis Report](https://drive.google.com/file/d/1NiSkkErWhBcCBOZEkAI4Y6N6qLpdF26u/view?usp=drive_link)
+  
+## Machine Learning with Python
+### Project 1
+**Machine Learning Analysis– Machine Learning-Driven Loan Risk Prediction and Approval Optimization -- Bajaj Finserv, India (_March 2025 – April 2025_)**
+-	Developed supervised learning models (Random Forest, Logistic Regression, KNN) to predict loan defaults with 81% accuracy.
+-	Analyzed and built datasets for training, improving decision-making efficiency by 40% and reducing default rates by 18%.
+-	Presented model results and recommendations clearly to non-technical stakeholders.
+- [Machine Learning](https://drive.google.com/file/d/1UohW1cxnwDuJZFXfxWgR5KDM43UW-rKn/view?usp=drive_link)
+  
+### Project 2
+**Machine Learning Analysis-Heart Disease Risk Prediction Model for Early Intervention–Parkway Pantai Healthcare, India (_Feb. 2025 – March 2025_)**
+- Achieved an accuracy score of 73% in predicting heart disease through the development of a machine learning model. This helped with early detection and aided prevention efforts
+-	Conducted exploratory data analysis (EDA) on large datasets of patient information, identifying key risk factors and correlations that informed model development.
+-	Enhanced healthcare outcomes through the prediction of heart disease, positively impacting patients’ well-being.
+- [Machine Learning](https://drive.google.com/file/d/1AlgQkKvrLLZNLbQzf7jmzu51Ga-DYRJJ/view?usp=drive_link)
 
 # Education
 - Bachelor of Science (BSc) in Industrial Engineering & Management @ Fontys University of Applied Sciences, Eindhoven, The Netherlands		2019 – 2023
