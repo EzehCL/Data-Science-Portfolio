@@ -124,13 +124,23 @@
 
 ## Data Analysis with MS. Excel
 ### Project 1
-**Data Analyst--Customer Retention and Performance Monitoring Dashboard – Ons Huis, Netherlands (_March 2020 – May 2020_)**
+**Data Analysis--Customer Retention and Performance Monitoring Dashboard – Ons Huis, Netherlands (_March 2020 – May 2020_)**
 -	Created and maintained KPI dashboards for tracking occupancy, revenue, and customer satisfaction using Excel and Power BI.
 -	Identified actionable trends that led to a 15% increase in property revenue and a 10% improvement in customer retention.
 - Provided actionable recommendations to management, contributing to a 15% growth in revenue.
 - [Property Performance Analysis Visualization and Dashboard](https://docs.google.com/spreadsheets/d/1BamYBnk2PXQOq7zUGqLzISS2K1IhiY6d/edit?usp=drive_link&ouid=109834936804106220766&rtpof=true&sd=true)
 - [Property Performance Analysis Report](https://drive.google.com/file/d/1NiSkkErWhBcCBOZEkAI4Y6N6qLpdF26u/view?usp=drive_link)
-  
+
+### Project 2
+**Data Analysis-- Sales Performance and Customer Analytics Report**
+-	The purpose of this analysis is to summarize the dashboard's visuals into a clear, professional picture of the company's sales performance.
+- It helps management understand who the customers are, by age, gender and region, and how they prefer to buy.
+- It identifies opportunities for growth, such as the weaker regions, the less active age groups and the underused sales channels.
+- It also provides evidence-based recommendations, so decisions on targeting, inventory and promotion rest on data rather than guesswork.
+- [Sale Performance and Customer Analytics Visualization and Dashboard](https://docs.google.com/spreadsheets/d/1u6cMyW-9jteQMH3uHa7DQ1pm7n5WYgEV/edit?usp=drive_link&ouid=109834936804106220766&rtpof=true&sd=true)
+- [Sales Performance and Customer Analytics Report](https://drive.google.com/file/d/1JMie5o-_VykSx8r1KGyG9Uv1zEjkv3DY/view?usp=drive_link)
+- [Excel Data](https://docs.google.com/spreadsheets/d/1u6cMyW-9jteQMH3uHa7DQ1pm7n5WYgEV/edit?usp=drive_link&ouid=109834936804106220766&rtpof=true&sd=true)
+
 ## Machine Learning with Python
 ### Project 1
 **Machine Learning Analysis– Machine Learning-Driven Loan Risk Prediction and Approval Optimization -- Bajaj Finserv, India (_March 2025 – April 2025_)**
