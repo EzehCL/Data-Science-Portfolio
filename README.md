@@ -9,8 +9,9 @@
 - **Data Analysis:** Data cleaning, data transformation, exploratory data analysis (EDA), trend analysis.
 - **Data Visualization:** Interactive dashboards, charts, reports, Power Query, Pivot Tables, Formulas, Functions, and KPI monitoring.
 - **Business Intelligence:** Performance tracking, customer insights, sales analysis, and business reporting.
-- **Tools:** Microsoft Excel and Power BI.
-- **Analytical Skills:** Critical thinking, problem-solving, statistical analysis, and data storytelling.  
+- **Tools:** Microsoft Excel, Power BI, Machine Learning
+- **Analytical Skills:** Critical thinking, problem-solving, statistical analysis, and data storytelling.
+- **Database Management:** Create, manage, retrieve, manipulate, and analyse data stored in relational databases
 
 # Programming and Database Management
 - Python, SQL, Pandas, NumPy, Scikit-Learn, Matplotlib, Seaborn
@@ -32,6 +33,7 @@
 
 # Projects 
 ## Data Analysis with Power BI
+- Data analysis with Power BI involves using data modelling, DAX, interactive visualisations and dashboards to transform raw data into meaningful insights that support business decision-making.
 ### Project 1
 **Business Intelligence Analyst – Customer Insights & Sales Optimization – Shopee Brazil (_March 2025 – April 2025_)**
 - Developed an interactive **Shopee Brazil Customers' Insights Dashboard** to analyse customer behaviour, purchasing patterns, and overall business performance.
@@ -123,6 +125,7 @@
 
 
 ## Data Analysis with MS. Excel
+- Data analysis with Excel involves using formulas, functions, PivotTables, charts and dashboards to clean, organise, analyse and visualise data to generate insights and support informed decision-making.
 ### Project 1
 **Data Analysis--Customer Retention and Performance Monitoring Dashboard – Ons Huis, Netherlands (_March 2020 – May 2020_)**
 -	Created and maintained KPI dashboards for tracking occupancy, revenue, and customer satisfaction using Excel and Power BI.
@@ -143,23 +146,24 @@
 
 ### Project 3
 **Data Analysis-- Workforce_Analytics_Report**
--	The purpose of this analysis is to summarize the dashboard's visuals into a clear, professional picture of the company's sales performance.
-- It helps management understand who the customers are, by age, gender and region, and how they prefer to buy.
-- It identifies opportunities for growth, such as the weaker regions, the less active age groups and the underused sales channels.
-- It also provides evidence-based recommendations, so decisions on targeting, inventory and promotion rest on data rather than guesswork.
+-	**Purpose, understanding the workforce:** Workforce analysis shows how many employees the organisation has, where they work, which departments they belong to, and how they are employed (full-time, part-time or contract).
+- **Purpose, tracking cost and turnover:** It measures payroll, salary ranges and the resignation rate. In this dataset, that means ₦22.65M in total salary and 20% attrition.
+- **Importance, better decisions:** It gives management evidence for hiring, retention, pay reviews and budgeting, instead of relying on assumptions.
+- **Importance, spotting risks early:** It highlights problems such as high turnover, uneven staffing across locations, pay gaps between departments, and slowing recruitment, so they can be addressed before they affect performance.
 - [Workforce_Analytics Visualization and Dashboard](https://docs.google.com/spreadsheets/d/1KPF408KxL8Dq8CUBvN2nMzrHwHONfY1J/edit?usp=drive_link&ouid=109834936804106220766&rtpof=true&sd=true)
 - [Workforce_Analytics_Report](https://drive.google.com/file/d/15oslHJVVm2hedX_mugnhAb3LEIcsjwP5/view?usp=drive_link)
 
 ### Project 4
 **Data Analysis-- Student_Performance_Report**
--	The purpose of this analysis is to summarize the dashboard's visuals into a clear, professional picture of the company's sales performance.
-- It helps management understand who the customers are, by age, gender and region, and how they prefer to buy.
-- It identifies opportunities for growth, such as the weaker regions, the less active age groups and the underused sales channels.
-- It also provides evidence-based recommendations, so decisions on targeting, inventory and promotion rest on data rather than guesswork.
+-	**Monitor Academic Performance:** To evaluate students' academic performance across different classes, genders and subjects, providing a clear understanding of their overall academic progress
+-	**Identify Strengths and Weaknesses:** To identify high-performing students and subjects where students are struggling, enabling teachers to provide targeted academic support.
+- **Support Data-Driven Decision-Making:** To help school management and teachers make informed decisions about teaching strategies, student development and academic improvement using analysed data.
+- **Improve Performance Tracking and Reporting:** To provide an interactive visual dashboard that simplifies the monitoring, comparison and presentation of student results, making academic reporting faster and more effective.
 - [Student_Performance_Visualization and Dashboard](https://docs.google.com/spreadsheets/d/1MGA56NpxkUqGzIvZgHYeh4Gxg8v7bmTb/edit?usp=drive_link&ouid=109834936804106220766&rtpof=true&sd=true)
 - [Student Performance_Report](https://drive.google.com/file/d/1dy6DEZSu-xJB4TkaRMn7AK8-_Ic6BYv-/view?usp=drive_link)
 
 ## Machine Learning with Python
+- Machine learning is a branch of artificial intelligence (AI) that enables computers to learn from data, identify patterns and make predictions or decisions without being explicitly programmed for every task.
 ### Project 1
 **Machine Learning Analysis– Machine Learning-Driven Loan Risk Prediction and Approval Optimization -- Bajaj Finserv, India (_March 2025 – April 2025_)**
 -	Developed supervised learning models (Random Forest, Logistic Regression, KNN) to predict loan defaults with 81% accuracy.
@@ -182,6 +186,7 @@
 # Certification
 ** Certificate in Data Science @ Xaltius Academy The Philippines (Online)(_September 2024 - March 2025_)**
 - Machine Learning with Python: Completed practical training in Machine Learning, gaining hands-on experience in data preprocessing, model building, and predictive analysis
+- Data Analysis with Python: Data analysis with Python using Python libraries such as Pandas, NumPy and Matplotlib to clean, manipulate, analyse and visualise data to extract meaningful   insights and support decision-making.
 -	Power BI: Built interactive dashboards to visualize and analyse business data from multiple data sources.
 -	Microsoft Excel: Used Pivot Tables to summarize and analyse large datasets easily, and to connect with multiple data sources with Power Query
 -	Storytelling (with data): To turn data insights into a clear narrative that explains “what happened, why it matters, and what to do next.”
