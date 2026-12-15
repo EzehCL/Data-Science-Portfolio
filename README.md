@@ -7,7 +7,7 @@
   
 **Technical Skill**
 - **Data Analysis:** Data cleaning, data transformation, exploratory data analysis (EDA), trend analysis.
-- **Data Visualization:** Interactive dashboards, charts, reports, and KPI monitoring.
+- **Data Visualization:** Interactive dashboards, charts, reports, Power Query, Pivot Tables, Formulas, Functions, and KPI monitoring.
 - **Business Intelligence:** Performance tracking, customer insights, sales analysis, and business reporting.
 - **Tools:** Microsoft Excel and Power BI.
 - **Analytical Skills:** Critical thinking, problem-solving, statistical analysis, and data storytelling.  
@@ -140,6 +140,24 @@
 - [Sale Performance and Customer Analytics Visualization and Dashboard](https://docs.google.com/spreadsheets/d/1u6cMyW-9jteQMH3uHa7DQ1pm7n5WYgEV/edit?usp=drive_link&ouid=109834936804106220766&rtpof=true&sd=true)
 - [Sales Performance and Customer Analytics Report](https://drive.google.com/file/d/1JMie5o-_VykSx8r1KGyG9Uv1zEjkv3DY/view?usp=drive_link)
 - [Excel Data](https://docs.google.com/spreadsheets/d/1u6cMyW-9jteQMH3uHa7DQ1pm7n5WYgEV/edit?usp=drive_link&ouid=109834936804106220766&rtpof=true&sd=true)
+
+### Project 3
+**Data Analysis-- Workforce_Analytics_Report**
+-	The purpose of this analysis is to summarize the dashboard's visuals into a clear, professional picture of the company's sales performance.
+- It helps management understand who the customers are, by age, gender and region, and how they prefer to buy.
+- It identifies opportunities for growth, such as the weaker regions, the less active age groups and the underused sales channels.
+- It also provides evidence-based recommendations, so decisions on targeting, inventory and promotion rest on data rather than guesswork.
+- [Workforce_Analytics Visualization and Dashboard](https://docs.google.com/spreadsheets/d/1KPF408KxL8Dq8CUBvN2nMzrHwHONfY1J/edit?usp=drive_link&ouid=109834936804106220766&rtpof=true&sd=true)
+- [Workforce_Analytics_Report](https://drive.google.com/file/d/15oslHJVVm2hedX_mugnhAb3LEIcsjwP5/view?usp=drive_link)
+
+### Project 4
+**Data Analysis-- Student_Performance_Report**
+-	The purpose of this analysis is to summarize the dashboard's visuals into a clear, professional picture of the company's sales performance.
+- It helps management understand who the customers are, by age, gender and region, and how they prefer to buy.
+- It identifies opportunities for growth, such as the weaker regions, the less active age groups and the underused sales channels.
+- It also provides evidence-based recommendations, so decisions on targeting, inventory and promotion rest on data rather than guesswork.
+- [Student_Performance_Visualization and Dashboard](https://docs.google.com/spreadsheets/d/1MGA56NpxkUqGzIvZgHYeh4Gxg8v7bmTb/edit?usp=drive_link&ouid=109834936804106220766&rtpof=true&sd=true)
+- [Student Performance_Report](https://drive.google.com/file/d/1dy6DEZSu-xJB4TkaRMn7AK8-_Ic6BYv-/view?usp=drive_link)
 
 ## Machine Learning with Python
 ### Project 1
