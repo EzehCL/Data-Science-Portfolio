@@ -140,8 +140,8 @@
 - It helps management understand who the customers are, by age, gender and region, and how they prefer to buy.
 - It identifies opportunities for growth, such as the weaker regions, the less active age groups and the underused sales channels.
 - It also provides evidence-based recommendations, so decisions on targeting, inventory and promotion rest on data rather than guesswork.
-- [Sale Performance and Customer Analytics Visualization and Dashboard](https://docs.google.com/spreadsheets/d/1u6cMyW-9jteQMH3uHa7DQ1pm7n5WYgEV/edit?usp=drive_link&ouid=109834936804106220766&rtpof=true&sd=true)
-- [Sales Performance and Customer Analytics Report](https://drive.google.com/file/d/1JMie5o-_VykSx8r1KGyG9Uv1zEjkv3DY/view?usp=drive_link)
+- [Sale Performance and Customer Analytics Visualization and Dashboard](https://drive.google.com/file/d/1skoFOoM4fGJCu1MdTmoVJmloOwulI_rn/view?usp=drive_link)
+- [Sales Performance and Customer Analytics Report](https://drive.google.com/file/d/1skoFOoM4fGJCu1MdTmoVJmloOwulI_rn/view?usp=drive_link)
 - [Excel Data](https://docs.google.com/spreadsheets/d/1u6cMyW-9jteQMH3uHa7DQ1pm7n5WYgEV/edit?usp=drive_link&ouid=109834936804106220766&rtpof=true&sd=true)
 
 ### Project 3
@@ -150,8 +150,8 @@
 - **Purpose, tracking cost and turnover:** It measures payroll, salary ranges and the resignation rate. In this dataset, that means ₦22.65M in total salary and 20% attrition.
 - **Importance, better decisions:** It gives management evidence for hiring, retention, pay reviews and budgeting, instead of relying on assumptions.
 - **Importance, spotting risks early:** It highlights problems such as high turnover, uneven staffing across locations, pay gaps between departments, and slowing recruitment, so they can be addressed before they affect performance.
-- [Workforce_Analytics Visualization and Dashboard](https://docs.google.com/spreadsheets/d/1KPF408KxL8Dq8CUBvN2nMzrHwHONfY1J/edit?usp=drive_link&ouid=109834936804106220766&rtpof=true&sd=true)
-- [Workforce_Analytics_Report](https://drive.google.com/file/d/15oslHJVVm2hedX_mugnhAb3LEIcsjwP5/view?usp=drive_link)
+- [Workforce_Analytics Visualization and Dashboard](https://drive.google.com/file/d/1skoFOoM4fGJCu1MdTmoVJmloOwulI_rn/view?usp=drive_link)
+- [Workforce_Analytics_Report](https://drive.google.com/file/d/1skoFOoM4fGJCu1MdTmoVJmloOwulI_rn/view?usp=drive_link)
 
 ### Project 4
 **Data Analysis-- Student_Performance_Report**
@@ -159,8 +159,8 @@
 -	**Identify Strengths and Weaknesses:** To identify high-performing students and subjects where students are struggling, enabling teachers to provide targeted academic support.
 - **Support Data-Driven Decision-Making:** To help school management and teachers make informed decisions about teaching strategies, student development and academic improvement using analysed data.
 - **Improve Performance Tracking and Reporting:** To provide an interactive visual dashboard that simplifies the monitoring, comparison and presentation of student results, making academic reporting faster and more effective.
-- [Student_Performance_Visualization and Dashboard](https://docs.google.com/spreadsheets/d/1MGA56NpxkUqGzIvZgHYeh4Gxg8v7bmTb/edit?usp=drive_link&ouid=109834936804106220766&rtpof=true&sd=true)
-- [Student Performance_Report](https://drive.google.com/file/d/1s6KLfhz9wZKodejFmxg45NCDVzcjeptt/view?usp=drive_link)
+- [Student_Performance_Visualization and Dashboard](https://docs.google.com/spreadsheets/d/1tDQTorZDpQQ-Rttp7R8qmWEOXwTW2mmJ/edit?usp=drive_link&ouid=109834936804106220766&rtpof=true&sd=true)
+- [Student Performance_Report](https://drive.google.com/file/d/1rrNcXXgji7JK06fCGJM3kSBdRTnzMq4l/view?usp=drive_link)
 
 ## Machine Learning with Python
 - Machine learning is a branch of artificial intelligence (AI) that enables computers to learn from data, identify patterns and make predictions or decisions without being explicitly programmed for every task.
