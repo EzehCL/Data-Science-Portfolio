@@ -183,7 +183,7 @@
 
 ### Project 6
 **Data Analysis-- Insurance_Portfolio_Performance_Report**
--- **Turns data into insight:** It converts 150 policy records into clear findings on premiums, claims, customers and regions.
+- **Turns data into insight:** It converts 150 policy records into clear findings on premiums, claims, customers and regions.
 - **Reveals problems early:** It shows that expired and cancelled policies make up 66% of premium value, so action can focus on renewals and retention.
 - **Informs better decisions:** It supports choices on pricing, claims control and sales effort with evidence instead of guesswork.
 - **Measures performance:** It provides a starting point for setting targets and tracking whether the business improves over time.
