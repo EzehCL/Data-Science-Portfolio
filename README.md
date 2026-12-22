@@ -126,15 +126,27 @@
 
 ## Data Analysis with MS. Excel
 - Data analysis with Excel involves using formulas, functions, PivotTables, charts and dashboards to clean, organise, analyse and visualise data to generate insights and support informed decision-making.
+
 ### Project 1
-**Data Analysis--Customer Retention and Performance Monitoring Dashboard – Ons Huis, Netherlands (_March 2020 – May 2020_)**
--	Created and maintained KPI dashboards for tracking occupancy, revenue, and customer satisfaction using Excel and Power BI.
--	Identified actionable trends that led to a 15% increase in property revenue and a 10% improvement in customer retention.
-- Provided actionable recommendations to management, contributing to a 15% growth in revenue.
-- [Property Performance Analysis Visualization and Dashboard](https://docs.google.com/spreadsheets/d/1BamYBnk2PXQOq7zUGqLzISS2K1IhiY6d/edit?usp=drive_link&ouid=109834936804106220766&rtpof=true&sd=true)
-- [Property Performance Analysis Report](https://drive.google.com/file/d/1NiSkkErWhBcCBOZEkAI4Y6N6qLpdF26u/view?usp=drive_link)
+**Data Analysis-- Technological_Device_Analysis_Performance_Report**
+- **Gives a clear product overview:** It organises 100 device records by brand, category, country and release year, with Phones and Audio making up 59%.
+- **Shows where value lies:** HP and Lenovo have the highest average prices, while HP, Lenovo and Apple represent about 74% of total price value.
+- **Supports stocking and pricing decisions:** Comparing brands, categories and prices helps managers plan what to stock for different budgets, from ₦10,849 to ₦899,236.
+- [Technological_Device_Analysis_Performance_Visualization and Dashboard](https://docs.google.com/spreadsheets/d/1WndZ_wyo2Rt9hH2xV2wgJ8bBfzEUu972/edit?usp=drive_link&ouid=109834936804106220766&rtpof=true&sd=true)
+- [Technological_Device_Analysis_Performance_Report](https://drive.google.com/file/d/1NoDpvifWPkyAtyVkh4pmzG7RWU-yXkeV/view?usp=drive_link)
+
 
 ### Project 2
+**Data Analysis-- Workforce_Analytics_Report**
+-	**Purpose, understanding the workforce:** Workforce analysis shows how many employees the organisation has, where they work, which departments they belong to, and how they are employed (full-time, part-time or contract).
+- **Purpose, tracking cost and turnover:** It measures payroll, salary ranges and the resignation rate. In this dataset, that means ₦22.65M in total salary and 20% attrition.
+- **Importance, better decisions:** It gives management evidence for hiring, retention, pay reviews and budgeting, instead of relying on assumptions.
+- **Importance, spotting risks early:** It highlights problems such as high turnover, uneven staffing across locations, pay gaps between departments, and slowing recruitment, so they can be addressed before they affect performance.
+- [Workforce_Analytics Visualization and Dashboard](https://drive.google.com/file/d/1skoFOoM4fGJCu1MdTmoVJmloOwulI_rn/view?usp=drive_link)
+- [Workforce_Analytics_Report](https://drive.google.com/file/d/1skoFOoM4fGJCu1MdTmoVJmloOwulI_rn/view?usp=drive_link)
+
+
+### Project 3
 **Data Analysis-- Sales Performance and Customer Analytics Report**
 -	The purpose of this analysis is to summarize the dashboard's visuals into a clear, professional picture of the company's sales performance.
 - It helps management understand who the customers are, by age, gender and region, and how they prefer to buy.
@@ -144,16 +156,17 @@
 - [Sales Performance and Customer Analytics Report](https://drive.google.com/file/d/1skoFOoM4fGJCu1MdTmoVJmloOwulI_rn/view?usp=drive_link)
 - [Excel Data](https://docs.google.com/spreadsheets/d/1u6cMyW-9jteQMH3uHa7DQ1pm7n5WYgEV/edit?usp=drive_link&ouid=109834936804106220766&rtpof=true&sd=true)
 
-### Project 3
-**Data Analysis-- Workforce_Analytics_Report**
--	**Purpose, understanding the workforce:** Workforce analysis shows how many employees the organisation has, where they work, which departments they belong to, and how they are employed (full-time, part-time or contract).
-- **Purpose, tracking cost and turnover:** It measures payroll, salary ranges and the resignation rate. In this dataset, that means ₦22.65M in total salary and 20% attrition.
-- **Importance, better decisions:** It gives management evidence for hiring, retention, pay reviews and budgeting, instead of relying on assumptions.
-- **Importance, spotting risks early:** It highlights problems such as high turnover, uneven staffing across locations, pay gaps between departments, and slowing recruitment, so they can be addressed before they affect performance.
-- [Workforce_Analytics Visualization and Dashboard](https://drive.google.com/file/d/1skoFOoM4fGJCu1MdTmoVJmloOwulI_rn/view?usp=drive_link)
-- [Workforce_Analytics_Report](https://drive.google.com/file/d/1skoFOoM4fGJCu1MdTmoVJmloOwulI_rn/view?usp=drive_link)
 
 ### Project 4
+**Data Analysis--Customer Retention and Performance Monitoring Dashboard – Ons Huis, Netherlands (_March 2020 – May 2020_)**
+-	Created and maintained KPI dashboards for tracking occupancy, revenue, and customer satisfaction using Excel and Power BI.
+-	Identified actionable trends that led to a 15% increase in property revenue and a 10% improvement in customer retention.
+- Provided actionable recommendations to management, contributing to a 15% growth in revenue.
+- [Property Performance Analysis Visualization and Dashboard](https://docs.google.com/spreadsheets/d/1BamYBnk2PXQOq7zUGqLzISS2K1IhiY6d/edit?usp=drive_link&ouid=109834936804106220766&rtpof=true&sd=true)
+- [Property Performance Analysis Report](https://drive.google.com/file/d/1NiSkkErWhBcCBOZEkAI4Y6N6qLpdF26u/view?usp=drive_link)
+
+
+### Project 5
 **Data Analysis-- Student_Performance_Report**
 -	**Monitor Academic Performance:** To evaluate students' academic performance across different classes, genders and subjects, providing a clear understanding of their overall academic progress
 -	**Identify Strengths and Weaknesses:** To identify high-performing students and subjects where students are struggling, enabling teachers to provide targeted academic support.
@@ -161,6 +174,17 @@
 - **Improve Performance Tracking and Reporting:** To provide an interactive visual dashboard that simplifies the monitoring, comparison and presentation of student results, making academic reporting faster and more effective.
 - [Student_Performance_Visualization and Dashboard](https://docs.google.com/spreadsheets/d/1tDQTorZDpQQ-Rttp7R8qmWEOXwTW2mmJ/edit?usp=drive_link&ouid=109834936804106220766&rtpof=true&sd=true)
 - [Student Performance_Report](https://drive.google.com/file/d/1rrNcXXgji7JK06fCGJM3kSBdRTnzMq4l/view?usp=drive_link)
+
+
+### Project 6
+**Data Analysis-- Insurance_Portfolio_Performance_Report**
+-- **Turns data into insight:** It converts 150 policy records into clear findings on premiums, claims, customers and regions.
+- **Reveals problems early:** It shows that expired and cancelled policies make up 66% of premium value, so action can focus on renewals and retention.
+- **Informs better decisions:** It supports choices on pricing, claims control and sales effort with evidence instead of guesswork.
+- **Measures performance:** It provides a starting point for setting targets and tracking whether the business improves over time.
+- [Insurance_Portfolio_Performance_Visualization and Dashboard](https://docs.google.com/spreadsheets/d/1pS6KMDJipwpb_H-16PtWtxsOAhZfPcPu/edit?usp=drive_link&ouid=109834936804106220766&rtpof=true&sd=true)
+- [Insurance_Portfolio_Performance_Report](https://drive.google.com/file/d/1Yz7ICKkYpZBbpMOJQRSn6pz-zwxmTd5x/view?usp=drive_link)
+
 
 ## Machine Learning with Python
 - Machine learning is a branch of artificial intelligence (AI) that enables computers to learn from data, identify patterns and make predictions or decisions without being explicitly programmed for every task.
