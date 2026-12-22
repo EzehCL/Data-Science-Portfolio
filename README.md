@@ -108,7 +108,7 @@
 
 
   ### Project 8
-  ***Data Analysis--Retail Inventory Performance and Profitability Report**
+  **Data Analysis--Retail Inventory Performance and Profitability Report**
 - Developed an interactive **Retail Inventory Performance and Profitability Dashboard** to analyse 1,000 products across eight categories and ten suppliers.
 - Monitored key business metrics, including product distribution, revenue, profitability, units sold, and stock availability.
 - Evaluated category performance and supplier contributions to identify revenue trends, profitability drivers, and inventory distribution.
