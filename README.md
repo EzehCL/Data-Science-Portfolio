@@ -3,7 +3,7 @@
 
 # Skills
 **Soft Skills**
-- Teamwork, Excellent communication, Stakeholder management, Report building, Project timing, Open-minded, Critical and innovative thinker, Proactive, Appreciate Feedback.
+- Teamwork, Excellent communication, Stakeholder management, Report building, Project timing, Open-minded, Critical and innovative thinker, Proactive, Appreciates feedback.
   
 **Technical Skill**
 - **Data Analysis:** Data cleaning, data transformation, exploratory data analysis (EDA), trend analysis.
@@ -87,11 +87,11 @@
   **Data Analysis--Project Achievement and Performance Report**
 - Developed an interactive **Project Achievement and Performance Dashboard** to monitor project delivery, budget utilisation, and workload distribution across the project portfolio.
 - Analysed planned versus actual project costs, revealing approximately 10M (27%) in budget savings against the total planned budget of 37M.
-- Monitored project completion rates and task statuses, identifying completed, delayed, not-started, and cancelled activities.
+- Monitored project completion rates and task statuses, identifying completed, delayed, not started, and cancelled activities.
 - Provided actionable insights into project progress, financial performance, and workload distribution to support management decisions and improve project delivery.
-- [Project Achievement and Performance Report Dashboard](https://drive.google.com/file/d/16uFJC6e6DytFQjD6cKyvxmM7NS_PD02Y/view?usp=drive_link)
-- [Project Achievement and Performance Report](https://drive.google.com/file/d/1MEYtIVEPX2EuWzR3rRQ5b-N8EJCasX2e/view?usp=drive_link)
-- [Excel Data](https://docs.google.com/spreadsheets/d/15cv0S_mXgvVfKgqzXK6CgQgcRMsir0ZM/edit?usp=drive_link&ouid=109834936804106220766&rtpof=true&sd=true)
+- [Project Achievement and Performance Report Dashboard](https://drive.google.com/file/d/1yZbW7kQj2MjIPZDYar7iYuPUrGsHaO2O/view?usp=drive_link)
+- [Project Achievement and Performance Report](https://drive.google.com/file/d/1jsEv57_xJWd3bhlCm_ZHTU06lfJowV-G/view?usp=drive_link)
+- [Excel Data](https://docs.google.com/spreadsheets/d/1coJfSGunFy6hBLEUE3LspZvsJZS4xZ8K/edit?usp=drive_link&ouid=109834936804106220766&rtpof=true&sd=true)
 
   ### Project 7
   ***Data Analysis--Retail Inventory Performance and Profitability Report**
@@ -109,8 +109,8 @@
 - Tracked key performance indicators, including total sales (USD 10.86K), 70 customers, 70 orders, and 168 units sold.
 - Analysed monthly sales trends to identify the significant difference in sales performance between January and February.
 - Evaluated customer purchasing patterns and order distribution to identify repeat customers, sales trends, and opportunities for business growth.
-- [Supermarket Sales Performance Dashboard](https://drive.google.com/file/d/1d4OId3nRX4KhXQhkq78MMOnb-kVOCHMb/view?usp=drive_link)
-- [Supermarket Sales Performance Report](https://drive.google.com/file/d/1MPPnl8TAaaW9jPsQqaACFxv7Cg5bfaru/view?usp=drive_link)
+- [Supermarket Sales Performance Dashboard](https://drive.google.com/file/d/15JzxMlMYav8zTFbNqdPTbi_Rj-VPWGcI/view?usp=drive_link)
+- [Supermarket Sales Performance Report](https://drive.google.com/file/d/188fdTCdQ9a7-B_S9RIKMUpdO53Lp7EXz/view?usp=drive_link)
 - [Excel Data](https://docs.google.com/spreadsheets/d/1-Ib6xeJwMR-Zdltx4Yju1FqcNkQ3JXBs/edit?usp=drive_link&ouid=109834936804106220766&rtpof=true&sd=true)
 
 - ### Project 9
